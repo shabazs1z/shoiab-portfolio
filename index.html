@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Shoiab R | Shoiab.dev</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Orbitron:wght@700&display=swap');
+        
+        body { font-family: 'Outfit', sans-serif; background-color: #020202; color: #cbd5e1; }
+        .pro-font { font-family: 'Orbitron', sans-serif; }
+        
+        /* Interactive Background */
+        .cyber-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: 
+                radial-gradient(circle at 50% 50%, rgba(225, 29, 72, 0.05) 0%, transparent 50%),
+                linear-gradient(rgba(225, 29, 72, 0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(225, 29, 72, 0.02) 1px, transparent 1px);
+            background-size: 100% 100%, 40px 40px, 40px 40px;
+            z-index: -2;
+        }
+
+        .animated-blob {
+            position: absolute;
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(225, 29, 72, 0.08) 0%, transparent 70%);
+            filter: blur(80px);
+            z-index: -1;
+            animation: float 20s infinite alternate ease-in-out;
+        }
+
+        @keyframes float {
+            0% { transform: translate(-10%, -10%) scale(1); }
+            100% { transform: translate(20%, 20%) scale(1.2); }
+        }
+
+        .glass {
+            background: rgba(10, 10, 10, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+        }
+
+        .grade-highlight {
+            background: linear-gradient(145deg, rgba(225, 29, 72, 0.1), rgba(10, 10, 10, 0.8));
+            border: 1px solid rgba(225, 29, 72, 0.2);
+            transition: 0.4s;
+        }
+
+        .grade-highlight:hover {
+            border-color: #e11d48;
+            box-shadow: 0 0 40px rgba(225, 29, 72, 0.2);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden relative">
+
+    <div class="cyber-bg"></div>
+    <div class="animated-blob top-0 left-0"></div>
+    <div class="animated-blob bottom-0 right-0" style="animation-delay: -5s; background: radial-gradient(circle, rgba(59, 130, 246, 0.05) 0%, transparent 70%);"></div>
+
+    <nav class="fixed w-full z-50 glass border-b border-white/5 py-4 px-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="pro-font text-2xl font-bold text-white tracking-tighter uppercase font-black">SHOIAB<span class="text-rose-600">.DEV</span></a>
+            <div class="hidden md:flex space-x-8 text-[10px] font-bold tracking-widest uppercase items-center text-slate-400">
+                <a href="#home" class="hover:text-rose-600 transition">Home</a>
+                <a href="#about" class="hover:text-rose-600 transition">About</a>
+                <a href="#grades" class="hover:text-rose-600 transition">Achievements</a>
+                <a href="#skills" class="hover:text-rose-600 transition">Skills</a>
+                <a href="#projects" class="hover:text-rose-600 transition">Missions</a>
+                <a href="Resume.pdf" download class="hover:text-rose-600 transition"><i class="fas fa-file-download mr-1"></i> Resume</a>
+                <a href="mailto:syr22cs@cmrit.ac.in" class="bg-rose-600 px-5 py-2 rounded text-white font-bold hover:shadow-lg hover:shadow-rose-600/40 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center justify-center pt-24 px-6">
+        <div class="text-center max-w-4xl" data-aos="zoom-out" data-aos-duration="1200">
+            <div class="w-44 h-44 mx-auto mb-8 rounded-full bg-gradient-to-tr from-rose-600 to-blue-600 p-1 shadow-2xl relative">
+                <div class="absolute inset-0 rounded-full blur-xl bg-rose-600 opacity-20"></div>
+                <div class="w-full h-full rounded-full bg-black overflow-hidden relative">
+                    <img src="Shoiab.jpeg" alt="Syed Shoiab R" class="w-full h-full object-cover object-[center_15%]">
+                </div>
+            </div>
+            <h1 class="text-6xl md:text-8xl font-black text-white mb-4 tracking-tighter uppercase">SYED <span class="text-rose-600 italic">SHOIAB</span> R</h1>
+            <h2 class="text-xl md:text-2xl text-slate-400 mb-8 font-light italic">Architecting <span id="typewriter" class="text-white font-bold border-b-2 border-rose-600"></span></h2>
+            <p class="text-lg text-slate-400 leading-relaxed max-w-2xl mx-auto mb-10">
+                Engineering high-performance <strong>backend systems</strong> and <strong>AI architectures</strong> at CMRIT. 
+                Merging mathematical precision with scalable code.
+            </p>
+            
+            <div class="flex justify-center gap-4">
+                <a href="1CR22CS200_SYED_SHOIAB_R_RESUME.pdf" download class="group relative px-8 py-4 bg-transparent border border-rose-600 text-white font-bold uppercase tracking-widest text-xs overflow-hidden transition-all hover:shadow-[0_0_25px_rgba(225,29,72,0.4)]">
+                    <span class="relative z-10 flex items-center gap-2">
+                        <i class="fas fa-cloud-download-alt text-rose-600 group-hover:text-white transition-colors"></i> 
+                        Download Resume
+                    </span>
+                    <div class="absolute inset-0 bg-rose-600 translate-y-[101%] group-hover:translate-y-0 transition-transform duration-300"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="pro-font text-3xl font-bold text-white mb-8 uppercase tracking-widest border-l-4 border-rose-600 pl-6">
+                        Professional Mission
+                    </h2>
+                    <div class="space-y-6 text-slate-400 text-lg leading-relaxed">
+                        <p>
+                            I am a dedicated <span class="text-white font-semibold">Computer Science Engineer</span> with a passion for building systems that are not just functional, but highly optimized and secure. Currently maintaining a <span class="text-rose-600 font-bold">9.1 CGPA</span>, I focus on the intersection of data-driven logic and robust backend engineering.
+                        </p>
+                        <p>
+                            My journey in tech is driven by curiosity—from deconstructing complex algorithms to architecting <span class="text-white">AI-powered solutions</span>. I believe in writing code that is clean, scalable, and solves real-world problems.
+                        </p>
+                    </div>
+                </div>
+                <div class="glass p-8 rounded-[2.5rem] border-rose-600/20 relative" data-aos="fade-left">
+                    <div class="absolute -top-4 -right-4 w-20 h-20 bg-rose-600/10 blur-2xl rounded-full"></div>
+                    <h3 class="pro-font text-xl text-white mb-6 uppercase tracking-tight">Core Competencies</h3>
+                    <ul class="space-y-5">
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-rose-600/10 flex items-center justify-center text-rose-600"><i class="fas fa-brain"></i></div>
+                            <div>
+                                <p class="text-white font-bold text-sm">Artificial Intelligence</p>
+                                <p class="text-xs text-slate-500">Logic modeling and ML integration.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-blue-600/10 flex items-center justify-center text-blue-500"><i class="fas fa-code"></i></div>
+                            <div>
+                                <p class="text-white font-bold text-sm">Backend Engineering</p>
+                                <p class="text-xs text-slate-500">Scalable Python and Java architectures.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-600/10 flex items-center justify-center text-emerald-500"><i class="fas fa-shield-halved"></i></div>
+                            <div>
+                                <p class="text-white font-bold text-sm">Security & Databases</p>
+                                <p class="text-xs text-slate-500">Ensuring data integrity and encryption.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="grades" class="py-20 px-6 relative">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="pro-font text-center text-xl mb-12 tracking-[0.5em] text-slate-500 uppercase">Academic Excellence</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="grade-highlight p-12 rounded-3xl text-center" data-aos="fade-up">
+                    <h3 class="text-7xl font-black text-white pro-font">9.1</h3>
+                    <p class="text-rose-600 font-bold uppercase tracking-widest text-[10px] mt-4">Current CGPA @ CMRIT</p>
+                </div>
+                <div class="glass p-12 rounded-3xl text-center border-white/10" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-7xl font-black text-white pro-font opacity-80">96%</h3>
+                    <p class="text-slate-500 font-bold uppercase tracking-widest text-[10px] mt-4">12th Standard</p>
+                </div>
+                <div class="glass p-12 rounded-3xl text-center border-white/10" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-7xl font-black text-white pro-font opacity-80">97.4%</h3>
+                    <p class="text-slate-500 font-bold uppercase tracking-widest text-[10px] mt-4">10th Standard</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="pro-font text-center text-2xl mb-16 tracking-[0.4em] uppercase text-white">Technical Skills</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="glass p-8 rounded-2xl text-center group transition duration-500 hover:bg-rose-600/5" data-aos="zoom-in">
+                <i class="fab fa-python text-5xl text-blue-400 mb-4 transition transform group-hover:scale-110"></i>
+                <h3 class="text-white font-bold uppercase text-[10px] tracking-widest">Python</h3>
+            </div>
+            <div class="glass p-8 rounded-2xl text-center group transition duration-500 hover:bg-rose-600/5" data-aos="zoom-in" data-aos-delay="50">
+                <i class="fab fa-java text-5xl text-orange-500 mb-4 transition transform group-hover:scale-110"></i>
+                <h3 class="text-white font-bold uppercase text-[10px] tracking-widest">Java</h3>
+            </div>
+            <div class="glass p-8 rounded-2xl text-center group transition duration-500 hover:bg-rose-600/5" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fas fa-server text-5xl text-green-500 mb-4 transition transform group-hover:scale-110"></i>
+                <h3 class="text-white font-bold uppercase text-[10px] tracking-widest">Django/Flask</h3>
+            </div>
+            <div class="glass p-8 rounded-2xl text-center group transition duration-500 hover:bg-rose-600/5" data-aos="zoom-in" data-aos-delay="150">
+                <i class="fas fa-database text-5xl text-yellow-500 mb-4 transition transform group-hover:scale-110"></i>
+                <h3 class="text-white font-bold uppercase text-[10px] tracking-widest">SQL/NoSQL</h3>
+            </div>
+            <div class="glass p-8 rounded-2xl text-center group transition duration-500 hover:bg-rose-600/5" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fab fa-aws text-5xl text-orange-400 mb-4 transition transform group-hover:scale-110"></i>
+                <h3 class="text-white font-bold uppercase text-[10px] tracking-widest">AWS/Azure</h3>
+            </div>
+            <div class="glass p-8 rounded-2xl text-center group transition duration-500 hover:bg-rose-600/5" data-aos="zoom-in" data-aos-delay="250">
+                <i class="fab fa-linux text-5xl text-white mb-4 transition transform group-hover:scale-110"></i>
+                <h3 class="text-white font-bold uppercase text-[10px] tracking-widest">Linux</h3>
+            </div>
+            <div class="glass p-8 rounded-2xl text-center group transition duration-500 hover:bg-rose-600/5" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fas fa-mobile-alt text-5xl text-cyan-400 mb-4 transition transform group-hover:scale-110"></i>
+                <h3 class="text-white font-bold uppercase text-[10px] tracking-widest">Flutter</h3>
+            </div>
+            <div class="glass p-8 rounded-2xl text-center group transition duration-500 hover:bg-rose-600/5" data-aos="zoom-in" data-aos-delay="350">
+                <i class="fab fa-github text-5xl text-slate-400 mb-4 transition transform group-hover:scale-110"></i>
+                <h3 class="text-white font-bold uppercase text-[10px] tracking-widest">GitHub</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6 max-w-7xl mx-auto">
+        <h2 class="pro-font text-center text-2xl mb-16 tracking-[0.4em] uppercase text-white">Featured Projects</h2>
+        <div class="grid md:grid-cols-2 gap-12 text-left">
+            <div class="glass rounded-[2rem] p-10 border-l-4 border-rose-600" data-aos="fade-right">
+                <h3 class="text-2xl font-bold text-white mb-4 pro-font uppercase">AI Puzzle Solver</h3>
+                <p class="text-slate-400 text-sm mb-8 leading-relaxed">
+                    Designed a sophisticated <strong>Machine Learning model</strong> to analyze and solve logic puzzles like Sudoku. 
+                    Implemented custom computer vision algorithms for real-time grid detection.
+                </p>
+                <div class="flex gap-4 text-[10px] font-black text-rose-600 tracking-widest uppercase">
+                    <span>Python</span> | <span>AI/ML</span> | <span>CV</span>
+                </div>
+            </div>
+            <div class="glass rounded-[2rem] p-10 border-l-4 border-rose-600" data-aos="fade-left">
+                <h3 class="text-2xl font-bold text-white mb-4 pro-font uppercase">Crime Record System</h3>
+                <p class="text-slate-400 text-sm mb-8 leading-relaxed">
+                    Engineered a <strong>secure database architecture</strong> for law enforcement agency record management. 
+                    Ensures data integrity and rapid query execution using optimized SQL protocols.
+                </p>
+                <div class="flex gap-4 text-[10px] font-black text-rose-600 tracking-widest uppercase">
+                    <span>Python</span> | <span>MySQL</span> | <span>Security</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center border-t border-white/5 bg-black/40">
+        <div class="pro-font text-white text-xl mb-4 tracking-tighter uppercase font-black">SYED <span class="text-rose-600 italic">SHOIAB</span> R</div>
+        <div class="flex justify-center gap-10 text-3xl mb-10 text-slate-500">
+            <a href="https://github.com/shoiab1310" class="hover:text-white transition"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/syed-shoiab-r-a22b34309" class="hover:text-white transition"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <p class="text-slate-600 text-[10px] uppercase tracking-[0.5em]">Linguistic Competency: Kannada • English • Hindi • Urdu</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+        const textElement = document.getElementById('typewriter');
+        const phrases = ["Autonomous AI.", "Scalable Backend.", "Robust Systems."];
+        let pIdx = 0, cIdx = 0, isDel = false;
+        function type() {
+            const curr = phrases[pIdx];
+            textElement.textContent = isDel ? curr.substring(0, cIdx - 1) : curr.substring(0, cIdx + 1);
+            cIdx = isDel ? cIdx - 1 : cIdx + 1;
+            if (!isDel && cIdx === curr.length) { isDel = true; setTimeout(type, 2000); }
+            else if (isDel && cIdx === 0) { isDel = false; pIdx = (pIdx + 1) % phrases.length; setTimeout(type, 500); }
+            else { setTimeout(type, isDel ? 50 : 100); }
+        }
+        document.addEventListener('DOMContentLoaded', type);
+    </script>
+</body>
+</html>
